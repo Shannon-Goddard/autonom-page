@@ -255,6 +255,7 @@ img { max-width: 100%; display: block; }
   line-height: 1.7;
 }
 .hero-cta { margin-top: 1rem; font-size: 1.1rem; padding: 0.9rem 2.2rem; }
+.coming-soon-cta { opacity: 0.45; cursor: default; pointer-events: none; }
 
 /* ─── Features ───────────────────────────────────────────────────────────────── */
 #features { background: var(--surface); }
@@ -313,6 +314,16 @@ img { max-width: 100%; display: block; }
 
 /* ─── Get Started ────────────────────────────────────────────────────────────── */
 #get-started { background: var(--surface); }
+
+.coming-soon-note {
+  max-width: 520px;
+  margin: 0 auto 1.5rem;
+  padding: 1.25rem 1.5rem;
+  text-align: center;
+  font-size: 0.95rem;
+  color: var(--text-muted);
+}
+.coming-soon-note strong { color: var(--text); }
 
 .onboard-card {
   max-width: 520px;

@@ -89,7 +89,7 @@
       <p class="hero-tagline">Your personal website. Hosted free. Owned by you.</p>
       <p class="hero-sub">No subscriptions. No algorithms. No platform that can delete you.<br>
         Your content lives in your own GitHub repository — forever.</p>
-      <a href="#get-started" class="btn-primary hero-cta" aria-label="Get started with Autonom">Get Started — It's Free</a>
+      <a href="#get-started" class="btn-primary hero-cta coming-soon-cta" aria-label="Coming soon">Coming Soon</a>
     </div>
   </header>
 
@@ -214,8 +214,12 @@
     <div class="section-inner">
       <h2>Get Started</h2>
 
+      <div class="coming-soon-note glass">
+        <p>🚧 <strong>Coming soon</strong> — Autonom is still in testing. Sign-ups will open shortly.</p>
+      </div>
+
       <!-- Step 1: TOS + GitHub connect -->
-      <div id="step-tos" class="onboard-card glass">
+      <div id="step-tos" class="onboard-card glass" style="display:none;">
         <h3>Before we begin</h3>
         <ul class="tos-list">
           <li>Autonom stores only your GitHub username and public URL.</li>
@@ -234,7 +238,7 @@
       </div>
 
       <!-- Step 1.5: Install App (shown after OAuth, before deploy form) -->
-      <div id="step-install" class="onboard-card glass hidden" aria-label="Install Autonom app">
+      <div id="step-install" class="onboard-card glass hidden" style="display:none;"> aria-label="Install Autonom app">
         <h3>One more step</h3>
         <p class="form-hint">Click below to install the Autonom app on your GitHub account. Choose <strong>All repositories</strong> when prompted.</p>
         <a id="install-link" href="#" class="btn-primary" aria-label="Install Autonom on GitHub">Install Autonom on GitHub</a>
